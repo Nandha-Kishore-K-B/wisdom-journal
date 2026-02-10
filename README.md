@@ -74,9 +74,8 @@ The application will automatically:
 **3. View Streaks**
 **4. Add New Habits**
 
-## 🌟 Features
-
-![Dashboard Screenshot](screenshot.png)
+## 📸 Screenshots
+<img width="670" height="610" alt="Screenshot" src="https://github.com/user-attachments/assets/258a5ca2-a383-47bf-ad8a-44b22e084f82" />
 
 ## 🎯 Key Algorithms Implemented
 
